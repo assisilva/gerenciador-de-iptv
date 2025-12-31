@@ -1,0 +1,5 @@
+{
+  "name": "Gerenciador de Vendas IPTV",
+  "description": "Uma aplicação completa para gerenciar vendas de listas IPTV, clientes, planos e assinaturas. Fornece um painel moderno para acompanhar as principais métricas, gerenciar clientes e planos, e monitorar o status das assinaturas para otimizar seu processo de vendas.",
+  "requestFramePermissions": []
+}
